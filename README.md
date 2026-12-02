@@ -2,7 +2,7 @@
 
 Run many [DeepSeek](https://www.deepseek.com) agents in parallel from Claude Code, each in its own **git worktree**, so they can edit files and run commands without stepping on each other (or on you).
 
-DeepTree is a Claude Code mod that adds one tool, `mcp__deepseek__ask`. Claude hands DeepSeek a self-contained task; DeepSeek works in a private worktree and branch, and Claude reviews the diff.
+DeepTree is a Claude Code mod that adds one tool, `mcp__deeptree__ask`. Claude hands DeepSeek a self-contained task; DeepSeek works in a private worktree and branch, and Claude reviews the diff.
 
 ## What an agent can do
 

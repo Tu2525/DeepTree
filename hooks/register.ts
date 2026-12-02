@@ -74,7 +74,7 @@ export const register: Register = (on) => {
     return next(e)
   })
 
-  on('tool.run', { tool: 'mcp__deepseek__ask' }, async ($, e, next) => {
+  on('tool.run', { tool: 'mcp__deeptree__ask' }, async ($, e, next) => {
     const { prompt, model, thinking, worktree } = e as unknown as { prompt: string; model?: string; thinking?: boolean; worktree?: boolean }
     const key = await $.env.get('DEEPSEEK_API_KEY')
     if (!key) return { deny: 'DEEPSEEK_API_KEY is not set in the environment Claude Code was started from.' }
