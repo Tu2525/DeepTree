@@ -1,5 +1,5 @@
 {
-  "name": "deeptree",
+  "name": "deepseek",
   "version": "0.1.0",
   "description": "Parallel DeepSeek agents for Claude Code, each in its own git worktree",
   "license": "MIT",
